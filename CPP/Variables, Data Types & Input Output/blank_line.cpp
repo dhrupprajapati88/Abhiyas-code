@@ -3,6 +3,6 @@
 #include<iostream>
 using namespace std;
 int main(){
-    cout<<"Top"<< "\n\ncd" <<"Bottom" <<endl;
+    cout<<"Top"<< "\n\n" <<"Bottom" <<endl;
     return 0;
 }
