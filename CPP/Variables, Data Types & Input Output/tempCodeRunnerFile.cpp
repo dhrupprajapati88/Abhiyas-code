@@ -1,1 +1,0 @@
-Print the sentence `She said "hello" to me.` including the double quotes around `hello`
