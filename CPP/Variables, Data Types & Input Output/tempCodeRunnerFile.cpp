@@ -1,1 +1,1 @@
-Print `Top` and `Bottom` with one blank line between them. Use `\n` to create the blank line.
+Print the sentence `She said "hello" to me.` including the double quotes around `hello`
