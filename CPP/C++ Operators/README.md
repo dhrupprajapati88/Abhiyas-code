@@ -83,13 +83,16 @@ After completing each topic, solve **5 coding challenges** to strengthen your un
 
 Each topic will have the following difficulty distribution:
 
-| Difficulty | Number of Challenges |
-|---|---:|
-| Medium | 1 |
-| Hard | 2 |
-| Very Hard | 2 |
-| **Total** | **5** |
-
+|----------------|----------------------|
+| Difficulty     | Number of Challenges |
+|----------------|---------------------:|
+| Medium         | 1                    |
+| Hard           | 2                    |
+| Very Hard      | 2                    |
+|----------------|----------------------|
+| **Total**      | **5**                |
+|----------------|----------------------|
+ 
 Apply the concepts learned in each topic to solve increasingly challenging problems.
 
 ---
@@ -100,12 +103,15 @@ After completing all six topics, solve 5 mixed coding challenges.
 
 These challenges will combine concepts from different sections of the chapter.
 
-| Difficulty | Number of Challenges |
-|---|---:|
-| Medium | 1 |
-| Hard | 2 |
-| Very Hard | 2 |
-| **Total** | **5** |
+|----------------|----------------------|
+| Difficulty     | Number of Challenges |
+|----------------|---------------------:|
+| Medium         | 1                    |
+| Hard           | 2                    |
+| Very Hard      | 2                    |
+|----------------|----------------------|
+| **Total**      | **5**                |
+|----------------|----------------------|
 
 **Objective:**
 - Combine multiple operators in a single problem.
@@ -119,12 +125,17 @@ These challenges will combine concepts from different sections of the chapter.
 
 Complete 5 challenging coding projects covering the concepts studied throughout this chapter.
 
-| Difficulty | Number of Projects |
-|---|---:|
-| Medium | 1 |
-| Hard | 2 |
-| Very Hard | 2 |
-| **Total** | **5** |
+
+|----------------|----------------------|
+| Difficulty     | Number of  Projects  |
+|----------------|---------------------:|
+| Medium         | 1                    |
+| Hard           | 2                    |
+| Very Hard      | 2                    |
+|----------------|----------------------|
+| **Total**      | **5**                |
+|----------------|----------------------|
+
 
 ### Project Requirements
 
@@ -158,17 +169,21 @@ By the end of this chapter, I should be able to:
 
 ## Practice Summary
 
-| Section | Practice |
-|---|---:|
-| Introduction to Operators | 5 Challenges |
-| Arithmetic Operators | 5 Challenges |
-| Assignment Operators | 5 Challenges |
-| Comparison Operators | 5 Challenges |
-| Logical Operators | 5 Challenges |
-| Operator Precedence | 5 Challenges |
-| Mixed Practice | 5 Challenges |
-| Chapter Projects | 5 Projects |
-| **Total** | **35 Exercises** |
+|---------------------------------|-------------------|
+| Section                         | Practice          |
+|----------------------------     |------------------:|
+| Introduction to Operators       | 5 Challenges      |
+| Arithmetic Operators            | 5 Challenges      |
+| Assignment Operators            | 5 Challenges      |
+| Comparison Operators            | 5 Challenges      |
+| Logical Operators               | 5 Challenges      |
+| Operator Precedence             | 5 Challenges      |
+| Mixed Practice                  | 5 Challenges      |
+| Chapter Projects                | 5 Projects        |
+|---------------------------------|-------------------|
+| **Total**                       | **35 Exercises**  |
+|---------------------------------|-------------------|
+
 
 **Learning Philosophy:** Understand → Practice → Challenge → Combine → Build.
 
